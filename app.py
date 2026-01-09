@@ -1,9 +1,11 @@
-print("Hello Hooks"); print("Hello")
+print("Hello Hooks")
 
-access_kes='iuhfiush'
 
 def sum():
-    a=34
-    b=2
+    a = 34
+    b = 2
 
-    return a+c
+    return a+b
+
+
+sum()
